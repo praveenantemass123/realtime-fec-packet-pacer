@@ -1,4 +1,4 @@
-# Low-Latency Real-Time Streaming Transport (`plivo-systems-23MF3IM07`)
+# Low-Latency Real-Time Streaming Transport (`realtime-fec-packet-pacer`)
 
 [![C](https://img.shields.io/badge/C-Systems-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
 [![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -34,7 +34,7 @@ A high-performance **C & Python real-time packet pacing and Forward Error Correc
 ## Repository Structure
 
 ```text
-plivo-systems-23MF3IM07/
+realtime-fec-packet-pacer/
 ├── sender.c        # 4MB burst buffer, 19ms precision pacer & Modulo-35 FEC
 ├── receiver.c      # Immediate forwarding & FEC packet recovery
 ├── Makefile        # Builds `sender` and `receiver` C binaries (-O2 -Wall)
